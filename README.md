@@ -81,9 +81,11 @@ after training, and printed classification reports).
 ## Team contributions
 | Name | Tasks contributed |
 |---|---|
-| *fill in* | *fill in* |
-| *fill in* | *fill in* |
-| *fill in* | *fill in* |
+| Nehemie | *fill in* |
+|Jolly | *fill in* |
+| shemy| *fill in* |
+| Celine| *fill in* |
+
 
 ## Notes on the current placeholder data
 Because the assignment's Google Sheets require sign-in to export programmatically,
